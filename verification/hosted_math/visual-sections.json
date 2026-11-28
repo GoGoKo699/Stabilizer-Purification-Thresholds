@@ -1,0 +1,16 @@
+{
+  "README.md": [
+    "Run the Pauli unanimity filter"
+  ],
+  "science/constructions.md": [
+    "The accepted four-copy operation",
+    "Exact conditional gain for every direction",
+    "Deterministic five-copy operation"
+  ],
+  "science/interpretation.md": [
+    "Postselection and the physical budget"
+  ],
+  "verification/README.md": [
+    "Exact reference values"
+  ]
+}
