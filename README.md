@@ -26,6 +26,14 @@ The four-copy protocol randomly selects a Pauli basis, measures all four inputs,
 
 The converses hold over the full stabilizer Choi cone, including arbitrary completely stabilizer-preserving accepted maps. The attaining protocols use ordinary Pauli measurements and classical control. Copies are counted per attempted batch, and fidelity averages the relevant measurement outcomes. The [model](science/model-and-results.md) states these conventions precisely.
 
+## Run the Pauli unanimity filter
+
+1. **Load an independent batch.** Use four input qubits for a heralded attempt. For a deterministic run, load a fifth input of the same quality and keep it outside the measurement circuit.
+2. **Choose one basis for the batch.** Draw uniformly from X, Y and Z, then measure the first four qubits in that same basis. Use projective measurements that leave the measured qubits in the recorded eigenstates.
+3. **Route the output from the four signs.** If all four signs agree, keep the first measured qubit, discard the other inputs and flag acceptance. For any other pattern, return no qubit in the four-copy mode or return the untouched fifth qubit in the deterministic mode. The heralded mode consumes all four inputs even on rejection.
+
+The [worked case at polarization one third](science/constructions.md#haar-score-and-an-exact-example) gives the success probabilities and fidelities. Throughout the stated polarization interval, the returned qubit has strict fidelity gain for every target direction after averaging over accepted outcomes in the four-copy mode or all outcomes in the five-copy mode.
+
 ## Read the result
 
 - [Scientific account](science/README.md): the connected route from definitions to physical interpretation.
