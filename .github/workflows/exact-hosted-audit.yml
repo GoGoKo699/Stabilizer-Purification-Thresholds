@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
-      CAPTURE_REVISION: 2d8b0a0d26ebd76f14366a78174c2d09cf1769b3
+      CAPTURE_REVISION: 2b215644033b617b6e9846df4a6a49722d7f618e
     steps:
       - name: Check out the verification helpers
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
