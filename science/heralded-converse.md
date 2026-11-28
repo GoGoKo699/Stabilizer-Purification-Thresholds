@@ -159,12 +159,13 @@ The order of $`i,\ell`$ in the last line is immaterial. Put $`A=\langle\mathsf A
 The required sphere moments are
 
 ```math
-\int u_a\,d\mu=0,\qquad
-\int u_a u_b\,d\mu=\frac{\delta_{ab}}3,
-\qquad
+\begin{aligned}
+\int u_a\,d\mu&=0,\\
+\int u_a u_b\,d\mu&=\frac{\delta_{ab}}3,\\
 \int u_a u_b u_c u_d\,d\mu
-=\frac{\delta_{ab}\delta_{cd}+\delta_{ac}\delta_{bd}
+&=\frac{\delta_{ab}\delta_{cd}+\delta_{ac}\delta_{bd}
 +\delta_{ad}\delta_{bc}}{15}.
+\end{aligned}
 \qquad\text{(H12)}
 ```
 
